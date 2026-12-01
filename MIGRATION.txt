@@ -1,0 +1,15 @@
+JARVIS NEW PACKAGE
+
+Old Streamlit jarvis_hud.py was removed from this new package.
+The React/Vite UI from j.a.r.v.i.s.zip is the primary frontend.
+Canonical backend files: server.py + Jarvis_brain.py.
+Do not run a second microphone/Whisper loop alongside server.py.
+
+Start:
+1) npm install
+2) python -m venv .venv
+3) .\.venv\Scripts\Activate.ps1
+4) pip install -r requirements.txt
+5) python server.py
+6) npm run dev
+7) Open http://localhost:3000

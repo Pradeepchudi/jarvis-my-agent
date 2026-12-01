@@ -1,0 +1,14 @@
+numpy
+sounddevice
+faster-whisper
+pyttsx3
+ollama
+psutil
+openwakeword
+onnxruntime
+keyboard
+selenium
+webdriver-manager
+streamlit
+flask
+flask-cors

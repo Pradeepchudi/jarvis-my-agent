@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-main: #02070D;
+    --bg-panel: #06111A;
+    --cyan-glow: #00f0ff;
+    --cyan-dim: rgba(0, 240, 255, 0.15);
+  }
+
+  body {
+    font-family: 'Rajdhani', sans-serif;
+    background-color: #02070D;
+    color: #e0f7ff;
+    overflow: hidden;
+  }
+}
+
+.font-orbitron {
+  font-family: 'Orbitron', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.font-rajdhani {
+  font-family: 'Rajdhani', sans-serif;
+}
+
+.font-tech {
+  font-family: 'Share Tech Mono', monospace;
+}
+
+/* Custom sci-fi glow utilities */
+.hud-panel {
+  background: rgba(6, 17, 26, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 240, 255, 0.18);
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.04), inset 0 0 15px rgba(0, 240, 255, 0.02);
+}
+
+.hud-panel-active {
+  background: rgba(8, 25, 40, 0.85);
+  border: 1px solid rgba(0, 240, 255, 0.45);
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.12), inset 0 0 20px rgba(0, 240, 255, 0.05);
+}
+
+.hud-glow {
+  filter: drop-shadow(0 0 8px rgba(0, 240, 255, 0.6));
+}
+
+.hud-glow-soft {
+  filter: drop-shadow(0 0 4px rgba(0, 240, 255, 0.35));
+}
+
+.hud-glow-strong {
+  filter: drop-shadow(0 0 16px rgba(0, 240, 255, 0.85));
+}
+
+/* Animations for concentric rings */
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes spinReverseSlow {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.8; transform: scale(1); filter: drop-shadow(0 0 8px rgba(0, 240, 255, 0.5)); }
+  50% { opacity: 1; transform: scale(1.02); filter: drop-shadow(0 0 16px rgba(0, 240, 255, 0.8)); }
+}
+
+@keyframes radarSweep {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 32s linear infinite;
+}
+
+.animate-spin-reverse {
+  animation: spinReverseSlow 44s linear infinite;
+}
+
+.animate-spin-medium {
+  animation: spinSlow 18s linear infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+/* Scrollbar customization for technical look */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(2, 7, 13, 0.8);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 240, 255, 0.25);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 240, 255, 0.5);
+}
