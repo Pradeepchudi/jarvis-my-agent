@@ -91,3 +91,4 @@ To use another installed model or change the timeout, set `OLLAMA_MODEL` or
 ## Important
 
 Do not run `jarvis_legacy.py`, `wake_word_jarvis.py`, or the Streamlit HUD at the same time as `server.py`. They create competing microphone/TTS loops.
+"# jarvis-my-agent" 
